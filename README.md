@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/app-icon.png" alt="Криптоскоп" width="128" />
+  <img src="assets/logo.png" alt="Криптоскоп" width="140" />
 </p>
 
 <h1 align="center">Криптоскоп XML Генератор</h1>
@@ -58,10 +58,3 @@
 ## Поддержка
 
 Telegram: **[@CryptoscopSupport](https://t.me/CryptoscopSupport)**
-
----
-
-<p align="center">
-  <img src="assets/logo.png" alt="Криптоскоп" width="72" /><br/>
-  <sub>Криптоскоп XML Генератор</sub>
-</p>
