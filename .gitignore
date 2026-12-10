@@ -1,0 +1,19 @@
+# Никогда не публиковать исходники и рабочие сборки
+*.py
+*.pyc
+__pycache__/
+*.spec
+build/
+dist/
+*.exe
+*.zip
+!assets/**
+handbooks/
+Справочники/
+docs/
+examples/
+templates/
+.venv/
+.env
+*.xlsx
+*.docx
